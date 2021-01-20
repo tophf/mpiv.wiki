@@ -1,12 +1,3 @@
-Source: https://w9p.co/userscripts/mpiv/host_rules.html (which will shut down on January 31st 2021).
-
----
-
--   [Mouseover Popup Image Viewer](../mpiv.html)
--   [Custom CSS](css.html)
--   [Custom Host Rules](host_rules.html)
--   [Changelog](changelog.html)
-
 Basics
 ------
 
@@ -19,8 +10,7 @@ which is accessible from your script manager's toolbar icon menu, e.g.
 "User Script Commands" → "Set up Mouseover Popup Image Viewer"
 (Greasemonkey).
 
-[MPIV's host rule
-repository](https://w9p.co/userscripts/mpiv/more_host_rules.html) (also [here](https://github.com/tophf/mpiv/wiki/MPIV's-host-rule-repository))
+[MPIV's host rule repository](https://github.com/tophf/mpiv/wiki/Rules)
 contains rules [shared](manage_rules.html) by other users. These rules
 can be accessed directly via settings dialog. In addition, rules you see
 in GreasyFork's forum can be installed by clicking them.
@@ -260,3 +250,4 @@ Tips & Gotchas {#tips}
 -   When you share your rules in forums, please enclose them in code
     tags so quotation marks don't get mangled.
 
+Source: https://w9p.co/userscripts/mpiv/host_rules.html
