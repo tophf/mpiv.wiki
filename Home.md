@@ -10,7 +10,7 @@ and videos behind links and thumbnails. Its features include:
 -   special support for image hosting services like imgur, gfycat and
     imagevenue as well as websites like facebook, imdb, twitter and
     wikipedia
--   extensibility using user-defined [host rules](https://github.com/tophf/mpiv/wiki/Writing-custom-host-rules)
+-   extensibility using user-defined [host rules](https://github.com/tophf/mpiv/wiki/Custom-host-rules)
 -   zooming and panning
 -   minimal user interface, e.g. zoom level is shown in the tab title
 -   gallery mode to flip through imgur and minus albums
