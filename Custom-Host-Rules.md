@@ -1,4 +1,4 @@
-Source: https://w9p.co/userscripts/mpiv/css.html (which will shut down on January 31st 2021).
+Source: https://w9p.co/userscripts/mpiv/host_rules.html (which will shut down on January 31st 2021).
 
 ---
 
