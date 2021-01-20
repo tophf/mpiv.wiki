@@ -1,3 +1,5 @@
+Copied from the original MPIV website https://w9p.co/userscripts/mpiv/ shut down as of January 31st, 2021.
+
 Introduction
 ------------
 
@@ -8,7 +10,7 @@ and videos behind links and thumbnails. Its features include:
 -   special support for image hosting services like imgur, gfycat and
     imagevenue as well as websites like facebook, imdb, twitter and
     wikipedia
--   extensibility using user-defined [host rules](mpiv/host_rules.html)
+-   extensibility using user-defined [host rules](https://github.com/tophf/mpiv/wiki/Writing-custom-host-rules)
 -   zooming and panning
 -   minimal user interface, e.g. zoom level is shown in the tab title
 -   gallery mode to flip through imgur and minus albums
@@ -56,5 +58,3 @@ Notes
 -   Icon taken from [Developer
     Kit](http://www.iconfinder.com/iconsets/developerkit) by Burak
     Ozturk.
-
-Copied from the original MPIV website https://w9p.co/userscripts/mpiv/ shut down as of January 31st, 2021.
