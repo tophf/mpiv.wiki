@@ -1,1 +1,1 @@
-Welcome to the mpiv wiki!
+Note: this wiki content is from the original MPIV website https://w9p.co/userscripts/mpiv/ which will shut down on January 31st 2021.
