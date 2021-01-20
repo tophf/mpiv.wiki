@@ -20,7 +20,7 @@ which is accessible from your script manager's toolbar icon menu, e.g.
 (Greasemonkey).
 
 [MPIV's host rule
-repository](https://w9p.co/userscripts/mpiv/more_host_rules.html)
+repository](https://w9p.co/userscripts/mpiv/more_host_rules.html) (also [here](https://github.com/tophf/mpiv/wiki/MPIV's-host-rule-repository))
 contains rules [shared](manage_rules.html) by other users. These rules
 can be accessed directly via settings dialog. In addition, rules you see
 in GreasyFork's forum can be installed by clicking them.
