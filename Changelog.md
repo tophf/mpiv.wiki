@@ -1,3 +1,7 @@
+Source: https://w9p.co/userscripts/mpiv/changelog.html (which will shut down on January 31st 2021).
+
+---
+
 -   [Mouseover Popup Image Viewer](../mpiv.html)
 -   [Custom CSS](css.html)
 -   [Custom Host Rules](host_rules.html)
