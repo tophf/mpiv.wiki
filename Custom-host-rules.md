@@ -42,17 +42,17 @@ Don't forget to [escape special
 characters](http://en.wikipedia.org/wiki/Escape_character), e.g. `\`
 becomes `\\` and `"` becomes `\"` when written as JSON string.
 
-Example: `{"r":"imagebam\\.com/image/", "q":"img[id]"}`
+&nbsp;&nbsp;&nbsp;&nbsp;Example: `{"r":"imagebam\\.com/image/", "q":"img[id]"}`
 
 You can show text as caption using property `"c"` which works similarly
 to property `"q"`, i.e. you specify a CSS selector and MPIV will pick
 the appropriate HTML attribute of the first matching element. The
 element's textual content will be used in case no fitting attributes
-exist. Property `"c"` reads from the same document as property `"q"`. If
-`"q"` doesn't exist, the selector will be applied on the local
+exist. Property `"c"` reads from the same document as property `"q"`.  
+If `"q"` doesn't exist, the selector will be applied on the local
 (currently active) browser tab.
 
-Example:
+&nbsp;&nbsp;&nbsp;&nbsp;Example:
 `{"r":"pinterest\\.com/pin/", "q":".pinImage", "c":"meta[property='og:description']"}`
 
 MPIV shows HTML tooltips as caption by defaut. This means if property
@@ -72,21 +72,21 @@ avoided. The pattern can be a URL or a vim/sed-inspired
 `/regexp/replacement/flags` string. Use `$1`, `$2` and so forth to
 reference RegExp groups you defined in property `"r"`.
 
-Example 1:
+&nbsp;&nbsp;&nbsp;&nbsp;Example 1:
 `{"r":"hotimg\\.com/image/([a-z0-9]+)", "s":"http://www.hotimg.com/direct/$1"}`
 
-Example 2: `{"r":"hotimg\\.com/image", "s":"/image/direct/"}`
+&nbsp;&nbsp;&nbsp;&nbsp;Example 2: `{"r":"hotimg\\.com/image", "s":"/image/direct/"}`
 
 It's also possible to provide a list (in square brackets) of
 substitution patterns. If the first replacement doesn't load
 successfully, MPIV will silently try the second one and so forth.
 
-Example:
+&nbsp;&nbsp;&nbsp;&nbsp;Example:
 `{"r":"example\\.com/pics", "s":["/small/large/", "/small/medium/"]}`
 
 Properties `"s"` and `"q"` can be used together if `"s"` is a single
-pattern. In this case, your constructed URL will be the input for `"q"`
-- not the element's original one. Use this fact to clean up URLs before
+pattern. In this case, your constructed URL will be the input for `"q"` -
+not the element's original one. Use this fact to clean up URLs before
 MPIV starts requesting them.
 
 By default, the regular expression is applied on `href` and `src`
@@ -107,7 +107,7 @@ Insert the property `"xhr":true` into the host rule and images will be
 downloaded in an alternative way which should circumvent such
 protections.
 
-Example:
+&nbsp;&nbsp;&nbsp;&nbsp;Example:
 `{"r":"stooorage\\.com/show/", "q":"#page_body div div img", "xhr":true}`
 
 If you want MPIV to process elements other than `<a>` and `<img>`
@@ -119,13 +119,13 @@ Keep in mind that even now regular expressions will only be applied on
 your own parsing code](host_rules.html#advanced). Property `"e"` can
 also be used as an elegant alternative to `"r"`.
 
-Example: `{"e":"a.avatar", "s":"/small/large/"}`
+&nbsp;&nbsp;&nbsp;&nbsp;Example: `{"e":"a.avatar", "s":"/small/large/"}`
 
 In order to avoid needless evaluation of rules that make only sense on a
 single website, write the site's domain (or a part of it) in property
 `"d"`.
 
-Example:
+&nbsp;&nbsp;&nbsp;&nbsp;Example:
 `{"d":"example-shop", "r":"data-product-pic=\"(http+?)\"", "s":"$1", "html":true}`
 
 Advanced Use {#advanced}
@@ -137,10 +137,10 @@ provides a maximum of flexibility.
 While `"s"` and `"q"` can either return a single URL or an array of
 URLs, `"c"` is expected to return a descriptive text string.
 
-Example 1:
+&nbsp;&nbsp;&nbsp;&nbsp;Example 1:
 `{"r":"example\\.com/foo", "s":"if(node.className == 'ad') return ''; else return m.input.toLowerCase();"}`
 
-Example 2:
+&nbsp;&nbsp;&nbsp;&nbsp;Example 2:
 `{"e":"a.pic", "s":"return ['png', 'gif', 'jpg'].map(function(ext) { return node.dataset.base + ext; });"}`
 
 If `"s"` returns `false`, MPIV will proceed to the next rule. If `"s"`
@@ -148,23 +148,23 @@ returns `''` (empty string), no further rule will be evaluated.
 
 **Available variables in "s":**
 
-m
+- m
 :   [RegExp result
     array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp/exec)
-node
+- node
 :   [HTML
     element](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement)
     that triggered popup
 
 **Available variables in "q" and "c":**
 
-doc
+- doc
 :   [DOM
     tree](https://developer.mozilla.org/en-US/docs/Web/API/HTMLDocument)
     of remote page (when `"q"` exists and HTTP response could be parsed)
-text
+- text
 :   raw HTTP response / source code of HTML page
-node
+- node
 :   [HTML
     element](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement)
     that triggered popup (in local DOM tree)
@@ -177,10 +177,10 @@ neither `"q"` nor `"s"` exists, MPIV will follow all HTTP redirections
 Rules with `"html":true` will be skipped during re-evaluation if the new
 input URL was taken from a different page.
 
-Example 1:
+&nbsp;&nbsp;&nbsp;&nbsp;Example 1:
 `{"r":"example\\.com/view", "q":"a[href*="imagebam"]", "follow":true}`
 
-Example 2:
+&nbsp;&nbsp;&nbsp;&nbsp;Example 2:
 `{"r":"example\\.com/redirect\\.php\\?decrypt=", "follow":true}`
 
 A few sites clip their thumbnails by putting them in containers smaller
@@ -196,7 +196,7 @@ a case-by-case basis.
 Use property `"css"` to apply CSS styling to the page in case the rule
 gets chosen.
 
-Example:
+&nbsp;&nbsp;&nbsp;&nbsp;Example:
 `{"e":"a.user-profile", "q":"#user-pic", "css":"#user-hovercard { display:none; }"}`
 
 MPIV has basic support for HTML5 video. Host rules may point to [source
