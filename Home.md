@@ -18,4 +18,4 @@ Use [Discussions](https://github.com/tophf/mpiv/discussions/categories/mpiv-host
     Kit](http://www.iconfinder.com/iconsets/developerkit) by Burak
     Ozturk.
 
-Source: original MPIV website https://w9p.co/userscripts/mpiv/ shut down as of January 31st, 2021:
+Source: original MPIV website https://w9p.co/userscripts/mpiv/ shut down as of January 31st, 2021.
