@@ -1,4 +1,8 @@
-Copied from the original MPIV website https://w9p.co/userscripts/mpiv/ shut down as of January 31st, 2021.
+### Rules
+
+Use [Discussions](https://github.com/tophf/mpiv/discussions/categories/mpiv-host-rules) to suggest new image hostings or report a problem with the existing [ones](../Rules).
+
+### Notes
 
 -   Some sites require an anti-hotlinking workaround. You might see a
     progress bar and odd filenames when it's being used.
@@ -13,3 +17,5 @@ Copied from the original MPIV website https://w9p.co/userscripts/mpiv/ shut down
 -   Icon taken from [Developer
     Kit](http://www.iconfinder.com/iconsets/developerkit) by Burak
     Ozturk.
+
+Source: original MPIV website https://w9p.co/userscripts/mpiv/ shut down as of January 31st, 2021:
