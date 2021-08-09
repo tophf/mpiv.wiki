@@ -59,8 +59,8 @@ Douban | `{"r":"(img\\d+\\.douban\\.com/)(?:(view/)(?:photo\|movie_poster_cover)
 DumpPix | `{"r":"(www\\.dumppix\\.com/images/\\w+)_thumb\\.jpg","s":"http://$1.jpg","html":true,"xhr":true}`
 e621 | `{"r":"e621\\.net/post/show/","q":"div.content a[href*='/data/']"}`
 EasyIMGHost | `{"r":"easyimghost\\.com\\/ImageHosting\\/","q":"img#img_obj"}`
-Ebay images | `{"d":"ebay.com","r":"(i\\.ebayimg\\.com\\/)(thumbs\\/)?(images\\/.*s)-l[0-9]+(\\.[A-Za-z]{3})","s":"https://$1$3-l1600$4"}`
-Ebay thumnails | `{"d":"ebay.com","e":"td.tdThumb>div>img","r":"(i\\.ebayimg\\.com\\/images\\/.*s)-l[0-9]+(\\.[A-z]{3})","s":["https://$1-l1600$2"]}`
+Ebay images | `{"d":"ebay.com","r":"(i\\.ebayimg\\.com\\/)(thumbs\\/)?(images\\/.*s)-l[0-9]+(\\.[a-z]3,4})","s":"https://$1$3-l1600$4"}`
+Ebay thumnails | `{"d":"ebay.com","e":"td.tdThumb>div>img","r":"(i\\.ebayimg\\.com\\/images\\/.*s)-l[0-9]+(\\.[a-z]{3,4})","s":["https://$1-l1600$2"]}`
 e-hentai | `{"d":"e-hentai.org","r":"e-hentai.org\\/s","q":"#img"}`
 Encyclopedia Damatica | `{"r":"(images\\.encyclopediadramatica\\.es/)thumb/([a-z0-9]+/[a-z0-9]+/.+?\\.(jpe?g\|gif\|png\|svg))","s":"http://$1$2"}`
 ExtraImage | `{"r":"extraimage\\.net","q":"#image-viewer-container"}`
