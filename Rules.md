@@ -39,6 +39,7 @@ Celebslam | `{"r":"(.+?celebuzz\\.com/.+?)(post\|gallery)_[a-z]+/(post\|gallery)
 Celebuzz/Egotastic/Idolator/SocialiteLife/Superficial/WWTDD | `{"r":"([a-z0-9\\.]+(celebuzz\|egotastic\|idolator\|socialitelife\|thesuperficial\|wwtdd)\\.com/wp-content/.+?)-(e[0-9]+-)?[0-9x]+\\.(jpe?g\|png\|gif)","s":"http://$1.$4"}`
 CHIP News | `{"r":"chip\\.de\\/.+grossbild","q":"img[alt]"}`
 Christian Forums | `{"d":"christianforums","e":"img[src*='avatars'], a.avatar > span","s":"var u = node.src \|\| node.style.backgroundImage.match(/[^()'\"]{10,}/)[0]; return u.replace(/avatars\\/.\\//, 'avatars/l/');"}`
+Chrome Developer | `{"d":"developer.chrome.com","r":".+\\.(jpe?\|pn)g.+","s":"/\\?auto=format&w=\\d+//","css":"img {filter: blur(0) !important;}"}`
 Chromium Bugtracker | `{"d":"bugs.chromium.org","r":"(attachment.+?)&thumb=1","s":"$1"}`
 chronos.to | `{"r":"chronos\\.to/t/([0-9]+)/([0-9]+)/([a-z0-9]+)+","s":"http://i$1.chronos.to/i/$2/$3.jpg"}`
 Cinespot | `{"r":"cinespot\\.net/gallery.+html","q":"#gsImageView img"}`
