@@ -110,7 +110,6 @@ IDontLikeYouInThatWay | `{"r":"(.+?idontlikeyouinthatway\\.com/.+)(t/\|-banner)(
 IGN | `{"r":"ign\\.com/images/","q":"#peekWindow > a"}`
 Image18 | `{"r":"image18\\.org/show/","q":"#picture"}`
 Image2You | `{"r":"(http://image2you\\.ru/allimages/)\\d_(_img_.+\\.(png\|gif\|jpe?g))","s":"$1$2","html":true}`
-ImageBam | `{"r": "imagebam\\.com/view/\\w+$","q":".main-image"}`
 ImageBanana | `{"r":"(imagebanana.com)\\/view\\/(.+)","s":"http://i.$1/img/$2"}`
 ImageCurl | `{"r":"imgcrl\\.org/v/([a-z0-9]+)","s":["http://cdn.imagecurl.org/images/$1.png","http://cdn.imagecurl.org/images/$1.jpg"],"xhr":true}`
 imagecurl - superfast url rewrite - no xhr - for rarbg -updated 24Feb2020 | `{"r":"(imagecurl.com)\\/viewer.php\\?file=(.+)$","s":"https://$1/images/$2"}`
