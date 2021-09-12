@@ -19,6 +19,7 @@ All Poster | `{"r":"all-poster\\.ru","q":"img"}`
 Alpha Coders (Wall) | `{"d":"wall.alphacoders.com","r":"(//images.+?/)thumb-\\d+-(.+)","s":"p=node.closest('.thumb-container'); return !p ? m[1]+m[2] : p.innerHTML.replace(/^[\\s\\S]*data-href.*?(\\/\\/.+?\\/download\\/.*?)\"[\\s\\S]*/, '$1')"}`
 AndroidPIT avatars | `{"r":"fs(\\d+)\\.androidpit\\.info/user/(x\\d+)/(\\d+)-65x70(.+)","s":"http://fs$1.androidpit.info/user/$2/$3-130x140$4"}`
 AndroidTapp | `{"r":"http:\\/\\/www.androidtapp.com\\/wp-content\\/uploads\\/(\\d{4}\\/\\d{2}\\/.+)-120x200\\.(png\|jpg)","s":"http://www.androidtapp.com/wp-content/uploads/$1.$2"}`
+AniList.co | `{"d": "anilist.co", "s": "var url = node.style.backgroundImage.slice(5,-2); return [url.replace(/\\/(avatar|cover)\\/[^\\/]*/i,'/$1/large')]"}`
 archdaily | `{"d":"archdaily.com","e":"a,img,.nr-image","html":true,"r":"(//images\\.adsttc\\.com/media/images/.+?/)(newsletter\|slideshow\|thumb_jpg\|small_jpg\|medium_jpg\|large_jpg)(/.+?)(\\.\\w+)","s":["$1original$3$4","$1large_jpg$3$4"]}`
 archive.moe (redirects) | `{"r":"archive.moe/[a-z0-9]+/redirect/","q":"return text.match(/url=([^\"]+)/)[1];"}`
 ArtStation | `{"d": "artstation.com", "e": ".project-image *", "s": "return node.closest('a').querySelector('.image').src.replace(/(.+?\\/)(\\d{13,}\\/)?smaller_square(\\/.+)/, '$1large$3&dl=1')"}`
