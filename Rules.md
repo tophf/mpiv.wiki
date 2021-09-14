@@ -82,7 +82,7 @@ Furaffinity | `{"r":"furaffinity\\.net/view/[0-9]+","q":"#37740750"}`
 Gamespot box | `{"r":"gamespot\\.com/pages/image_viewer/boxshot\\.php","q":".boxshot > img"}`
 Gamespot screenshots | `{"r":"(http://image\\.gamespotcdn\\.net/.+)(gum\|embed\|thumb)(\\d+\\.jpg)","s":"$1screen$3","html":true}`
 GearBest (product grid) | `{"d":"gearbest","e":".i_proImg > a, a.proImg_a","q":"return doc.querySelector('#js_jqzoom img').getAttribute('jqimg');"}`
-Gelbooru | `{"d": "gelbooru.com", "e": "a img", "s": "/thumbnail/sample/g"}`
+Gelbooru | `{"d": "gelbooru.com", "e": "a img", "s": ["/thumbnail/sample/g", "/(.*)thumbnails(.*)thumbnail_(.*)\\.(jpg\|png)/$1images$2$3.jpg/g", "/(.*)thumbnails(.*)thumbnail_(.*)\\.(jpg\|png)/$1images$2$3.png/g", "///i"]}`
 gifporntube.com | `{"r":"gifporntube\\.com/gifs/\\d+\\.html","q":[".player [src*='.webm']",".player [src*='.mp4']"]}`
 Gifyu | `{"r":"gifyu\\.com","s":"/\\.th//"}`
 Github (avatars and pictures in issues, wiki, etc.) | `{"d":"github.com","r":"(avatars.+?&s=)\\d+\|(raw\\.github)(\\.com/.+?/img/.+)$\|/(github)(\\.com/.+?/)blob/([^/]+/.+?\\.(?:png\|jpg\|jpeg\|bmp\|gif\|cur\|ico))$","s":"return 'https://'+(m[1] ? m[1]+'460' : m[2] ? m[2]+'usercontent'+m[3] : 'raw.'+m[4]+'usercontent'+m[5]+m[6])"}`
