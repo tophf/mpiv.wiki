@@ -247,6 +247,7 @@ Take.ms | `{"r":"//take.ms/[^/]+$"}`
 Taobao | `{"r":"((?:img\\d\\d\\.taobaocdn\|g(?:[^.]*\\.?){1,2}?\\.alicdn)\\.com\\/)(?:img\\/\|tps\\/http:\\/\\/img\\d\\d+\\.taobaocdn\\.com\\/)?((?:imgextra\|bao\\/uploaded)\\/i\\d+\\/[^!]+![^.]+\\.[^_]+)_.+","s":"http://$1$2"}`
 tehPARADOX (thread list, gallery mode) | `{"d":"tehparadox","e":"a[id^='thread_title_']","g":{"image":"div.post img.tcattdimgresizer"}}`
 Telug TV Stars | `{"d":"telugutvstars.co.in","r":"^(.+?/(?:galleries\|uploads).+?/?)(?:thumbs/thumbs_\|-\\d+x\\d+)(.+)$","s":"$1$2"}`
+thedoujin | `{"d": "thedoujin.com", "e": "a img", "s": ["/(.*)thumbs\\.(.*)thumbnails(.*)thumbnail_(.*)/$1$2images$3$4/g", "/(.*)/$1/i"]}`
 tophf/MPIV imagefap | `{"r":"imagefap\\.com/(image\|photo)","q":"[itemprop='contentUrl']"}`
 tophf/MPIV imagefap - gallery links on current page | `{"d":"imagefap.com","r":"imagefap\\.com/(image\|photo)/.+pgid","e":".expp-container tbody > tr > td[style^=\"width:180px\"] > a","s":"gallery","g":"var g = [...document.querySelectorAll(rule.e)].map(_=>({url:_.href})); g.index = node.href; return g","q":"[itemprop='contentUrl']"}`
 Topit | `{"d":"topit.me","e":"img","r":"topit\\.me/(m\\d*/.+\|.*?m\\.jpg$)","s":"u=[]; function both(pat,rep){if(node.src.match(pat))return u.push(node.src.replace(pat,rep),node.src.replace(pat,rep.replace('o','l')))} return both('/m/','/o/')\|\|both('/m','/o')\|\|both('m.','o.') ? u : false"}`
