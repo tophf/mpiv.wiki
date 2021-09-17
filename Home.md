@@ -1,6 +1,6 @@
 ### Rules
 
-Use [Discussions](https://github.com/tophf/mpiv/discussions/categories/mpiv-host-rules) to suggest new image hostings or report a problem with the existing [ones](../Rules).
+Use [Discussions](https://github.com/tophf/mpiv/discussions/categories/mpiv-host-rules) to suggest new image hostings or report a problem with the existing [ones](https://github.com/tophf/mpiv/wiki/Rules).
 
 ### Notes
 
