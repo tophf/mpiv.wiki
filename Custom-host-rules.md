@@ -62,7 +62,7 @@ of the element under the mouse cursor. Setting `"c"` to `""` (empty
 string) turns this off. In order to disable HTML tooltips for more than
 just a single host rule, check out [Custom CSS](css.html).
 
-Special Cases {#special}
+Special Cases
 -------------
 
 If the actual image URL can be derived from the link/thumbnail alone,
@@ -128,7 +128,7 @@ single website, write the site's domain (or a part of it) in property
 &nbsp;&nbsp;&nbsp;&nbsp;Example:
 `{"d":"example-shop", "r":"data-product-pic=\"(http+?)\"", "s":"$1", "html":true}`
 
-Advanced Use {#advanced}
+Advanced Use
 ------------
 
 Rule properties `"s"`, `"q"` and `"c"` may contain JavaScript code which
@@ -203,23 +203,7 @@ MPIV has basic support for HTML5 video. Host rules may point to [source
 elements](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/source)
 and return URLs ending in webm/mp4.
 
-Rule-O-Matic™ {#helper}
--------------
-
-Apply this regular expression\
- **/** **/i**\
- on href and src attributesthe HTML source of links and thumbnails.
-
-Rewrite URL to \
- which points to the actual imagea web page
-
-Grab actual image from remote page using this CSS selector:
-
-The remote site allowsforbids hotlinking.
-
-`Host rule will appear here.`{#json}
-
-Tips & Gotchas {#tips}
+Tips & Gotchas
 --------------
 
 -   Right click → "Inspect Element" is the easiest way to analyze the
