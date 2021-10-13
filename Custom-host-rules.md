@@ -234,4 +234,7 @@ Tips & Gotchas
 -   When you share your rules in forums, please enclose them in code
     tags so quotation marks don't get mangled.
 
+Quick reference: [link](../Custom-host-rules-(cheat-sheet))
+---
+
 Source: https://w9p.co/userscripts/mpiv/host_rules.html
