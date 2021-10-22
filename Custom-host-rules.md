@@ -221,16 +221,12 @@ Tips & Gotchas
 -   The page MPIV sees might be different from the one you see because
     MPIV doesn't run JavaScript on downloaded pages. Reload page with
     JavaScript disabled to see what's going on.
--   Host rules containing JavaScript will not work on sites that use
-    [Content Security
-    Policy](http://en.wikipedia.org/wiki/Content_Security_Policy). Same
-    goes for images from domains that aren't whitelisted. Solutions:
-    -   If browser refuses to load image, try inserting `"xhr":"data"`.
-        Maybe you're lucky and the "data:" protocol is whitelisted.
-    -   Use an extension or local HTTP proxy to strip/rewrite CSP header
-        from responses.
-    -   Disable CSP all together. (Firefox: security.csp.enable = false
-        in about:config)
+-   Host rules containing JavaScript will not work on sites that use a strict [Content Security Policy](http://en.wikipedia.org/wiki/Content_Security_Policy) that doesn't allow `unsafe-eval` via its `script-src` or `default-src`. Similarly, CSP may restrict image sources via `image-src` or `media-src`, in which case MPIV will try to use a `data:` or `blob:` workaround automatically, but these may be forbidden by the site's CSP too!
+
+    Solutions/workarounds:
+    -   Use an extension or local HTTP proxy to strip/rewrite CSP header from responses.
+    -   Disable CSP altogether. Tampermonkey has a setting for that. There are several extensions that can rewrite/modify HTTP headers. In Firefox you can set `security.csp.enable` to false in `about:config`.
+
 -   When you share your rules in forums, please enclose them in code
     tags so quotation marks don't get mangled.
 
