@@ -221,7 +221,7 @@ Tips & Gotchas
 -   The page MPIV sees might be different from the one you see because
     MPIV doesn't run JavaScript on downloaded pages. Reload page with
     JavaScript disabled to see what's going on.
--   Host rules containing JavaScript will not work on sites that use a strict [Content Security Policy](http://en.wikipedia.org/wiki/Content_Security_Policy) that doesn't allow `unsafe-eval` via its `script-src` or `default-src`. Similarly, CSP may restrict image sources via `image-src` or `media-src`, in which case MPIV will try to use a `data:` or `blob:` workaround automatically, but these may be forbidden by the site's CSP too!
+-   Host rules containing JavaScript may be unavailable on sites that use a strict [Content Security Policy](http://en.wikipedia.org/wiki/Content_Security_Policy) that doesn't allow `unsafe-eval` via its `script-src` or `default-src`, in which case MPIV will try to compile using the site's `nonce` or `GM_addElement` provided by Tampermonkey and Violentmonkey (2.13.0.12 or newer). Similarly, CSP may restrict image sources via `image-src` or `media-src`, in which case MPIV will try to use a `data:` or `blob:` workaround automatically, but these may be forbidden by the site's CSP too!
 
     Solutions/workarounds:
     -   Use an extension or local HTTP proxy to strip/rewrite CSP header from responses.
