@@ -78,7 +78,7 @@ Foursquare | `{"d":"foursquare.com","e":"div.photoShadow, li.photo, img","s":"va
 Fox Pix | `{"r":"foxpix\\.org/viewer.php","q":".text_align_center > a > img"}`
 FreeBunker | `{"r":"www\\.freebunker\\.com","q":"#img_obj","xhr":true}`
 freeimagepic.com | `{"r":"(freeimagepic\\.com/)thumbs(/\\w+\\.\\w+)","s":"http://$1images$2"}`
-Furaffinity | `{"r":"furaffinity\\.net/view/[0-9]+","q":"#37740750"}`
+Furaffinity | `{"d":"furaffinity.net", "e": "a[href^='/view/']", "q": "img#submissionImg"}`
 Gamespot box | `{"r":"gamespot\\.com/pages/image_viewer/boxshot\\.php","q":".boxshot > img"}`
 Gamespot screenshots | `{"r":"(http://image\\.gamespotcdn\\.net/.+)(gum\|embed\|thumb)(\\d+\\.jpg)","s":"$1screen$3","html":true}`
 GearBest (product grid) | `{"d":"gearbest","e":".i_proImg > a, a.proImg_a","q":"return doc.querySelector('#js_jqzoom img').getAttribute('jqimg');"}`
