@@ -50,7 +50,7 @@ com! Magazin | `{"r":"com-magazin\\.de.+tx_cms_showpic","q":"img"}`
 CoreIMG | `{"r":"coreimg\\.net/t/([0-9]+)/([0-9]+)/([a-z0-9]+)+","s":"http://i$1.coreimg.net/i/$2/$3.jpg"}`
 crazyimg.com | `{"r":"(crazyimg\\.com\\/images\\/[^$]+.jpg).html","s":"http://$1","xhr":true}`
 d3.ru | `{"d":"d3.ru","e":"img[data-src], a.b-preview_image","s":"return node.localName=='img' ? node.dataset.src : false"}`
-Danbooru | `{"d": "donmai.us", "u":"/360x360/","s": "/360x360\\///"}`
+Danbooru | `{"d": "donmai.us", "r": "(https://cdn.+/)\\d+x\\d+/(.+)", "s": "$1$2"}`
 Derpibooru | `{"r":"derpibooru\\.org/[0-9]+","q":"[title='View (no tags in filename)']"}`
 Derpibooru comments and forums | `{"d":"derpibooru.org","s":"return node.parentNode.parentNode.parentNode.href;","q":"[title='View (no tags in filename)']"}`
 Desan | `{"r":"desan\\.gixx\\.ru","q":"#imagen > a > img"}`
