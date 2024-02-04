@@ -149,6 +149,7 @@ InterPals Penpals | `{"r":"(ipstatic\\.net/)thumbs/[0-9x]+(.+?)(_[0-9])?(\\..+)"
 io.ua (images) | `{"r":"\\.io\\.ua/img_aa/\\w+/(\\d+)/(\\d+)/(\\d+)","s":["https://f.io.ua/img_aa/full/$1/$2/$3_f.jpg","https://g.io.ua/img_aa/large/$1/$2/$3.jpg"]}`
 iPic | `{"r":"ipic\\.lv/galleries/.+\\.html","q":"#gal_pic"}`
 iPicture | `{"r":"ipicture\\.ru/Gallery/viewfull/\\d*\\.html","q":"#newImg"}`
+issues.chromium.org | `{"d": "issues.chromium.org","e": ".bv2-issue-attachment-image + div a[href$='download=false']"}`
 iTrash | `{"r":"itrash\\.ru/.*\\.(jpg\|png)","q":"img.full"}`
 iTunes.apple.com | `{"d":"itunes.apple.com","e":"a,img,picture,.we-artwork__image","html":true,"r":"(//is\\d+-ssl\\.mzstatic\\.com/image/thumb/Music.+?)(/source/\|\\.jpg/\|\\.png/)(.+?)(\\.\\w+)","s":"$1$210000x0w.png"}`
 JPEG Share | `{"r":"jpegshare\\.net","q":"img"}`
