@@ -7,6 +7,7 @@ Name | Rule
 0xxx | `{"d":"0xxx","r":"0img\\.net/\\?v=","s":"/\\?v=/images//"}`
 10pix | `{"r":"10pix\\.ru/view.*","q":"#image"}`
 22pixx.xyz (rarbg.to screenshots imagehost) | `{"r":"22pixx\\.xyz/[a-z-]+/([0-9a-z/]+.jpe?g).html","s":"https://www.22pixx.xyz/o/$1"}`
+500px | `{"d":"500px.com","u":"//500px.com/photo/","s":"var v=node.closest('.column');if(v)for(v of Object.values(v))if((v=v?.children?.props?.photo?.images?.[0]?.url))return v"}`
 8muses (old template) | `{"r":"(www\\.8muses\\.com/_data/.+)cu_e[0-9x]+(.+)","s":"http://$1me$2"}`
 addons.mozilla.org (icons/thumbnails in list, gallery mode) | `{"d":"addons.mozilla.org","e":".addon .summary img, .addon .info h3 img, .addon .icon img","g":{"entry":"#preview.slider li","image":"a"},"s":"for(var a=node; a && (a.tagName!='A'); a=a.parentNode){}; return a ? a.href : false"}`
 addons.mozilla.org (screenshot) | `{"d":"addons.mozilla.org","r":"(.*/previews/)\\w+([^?]+)","s":"$1original$2"}`
