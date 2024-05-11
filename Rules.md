@@ -204,8 +204,7 @@ Pinterest | `{"d":"pinterest.com","e":"img, .Pin *","s":"if (e=node.localName=='
 PixelMake | `{"r":"pixelmake\\.ru/gallery/photo/full/\\?idPhoto=(.*)","s":"http://pixelmake.ru/uploads/full/$1.jpg"}`
 PixelUp | `{"r":"pixelup\\.net/image","q":"center img"}`
 pixhost.to fix | `{"r":"pixhost.to","q":"#image"}`
-Pixiv | `{"d":"www.pixiv.net","e":"a[href*='/artworks/']","r":"(https[^\"]*?/)c/\\d+x\\d+.*?(/img/.*?_p0)\\w+(.*)","s":["$1img-original$2.jpg","$1img-original$2.png"],"html":true}`
-Pixiv (links to albums/galleries on main page) | `{"d":"www.pixiv.net","e":"a.multiple[href*='/artworks/']","g":"var arr=Array(+text.match(/\"illust_page_count\":\"(\\d+)\"/)[1]).fill(text.match(/\"original\":\"(https.*?)\"/)[1].replace(/\\\\/g, '')).map((u,i)=>({url:u.replace('_p0.', `_p${i}.`)})); arr.title=text.match(/name=\"description\" content=\"(.*?)\"/)[1]; return arr"}`
+Pixiv | `{"r":"(www\\.pixiv\\.net)/(?:\\w\\w/)?artworks/(\\d+).*", "s":"https://$1/ajax/illust/$2/pages", "g":"let _=JSON.parse(text).body.map(_=>({url:_.urls.original})), i=node.querySelector('img[alt]'); _.title=i?i.alt:node.href; return _", "xhr":true}`
 Pixs | `{"r":"pixs\\.ru/showimage/.*","q":"#imgg"}`
 pixsense.net | `{"r":"(www\\.)?pixsense\\.net\\/site\\/v\\/.+","q":"a[href][style=\"float:left\"]","xhr":true}`
 PIXXXels.org | `{"r":"pixxxels\\.org","q":"a.btn:nth-child(2)"}`
