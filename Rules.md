@@ -18,6 +18,8 @@ AliExpress (mini thumbnails) | `{"d":"aliexpress.com","e":".osp a.item-img","q":
 AliExpress (thumbnails | `{"d":"aliexpress.com","r":"(.+?\\.jpg)_.+?\\.jpg.*","s":"$1"}`
 All Poster | `{"r":"all-poster\\.ru","q":"img"}`
 Alpha Coders (Wall) | `{"d":"wall.alphacoders.com","r":"(//images.+?/)thumb-\\d+-(.+)","s":"p=node.closest('.thumb-container'); return !p ? m[1]+m[2] : p.innerHTML.replace(/^[\\s\\S]*data-href.*?(\\/\\/.+?\\/download\\/.*?)\"[\\s\\S]*/, '$1')"}`
+Amazon link | `{"d":".amazon.", "e":"a[href]", "r":"amazon\\.(?:com\|de\|fr\|it\|ca\|co\\.uk\|com\\.mx\|co\\.jp\|sg\|ae\|br\|com\\.au\|nl\|in\|sa\|tr\|se\|pl)/(\\S+/)?(dp\|gp/slredirect)/[^?#]+", "g":"let _=text.match(/'colorImages': { 'initial': (\\[.+\\])},\\n/);if(_){_=JSON.parse(_[1]).map(u=>u.hiRes\|\|u.large)}else{_=doc.querySelector(\"[role='main'] img[src*='media-amazon']\")\|\|node.querySelector('img');if(!_)return '';_=[_.src]}_=_.map(u=>({url:u.replace(/(.+\\/[^/.]+)\\.[^/]+(\\.\\w+)$/,'$1$2')}));_.title=doc.title;return _"}`
+Amazon thumbnail | `{"d":".amazon.", "e":"img[src]", "r": "((?:(?:images\\.\|(?:images-[a-z]{2}\\.ssl-\|(?![gz]-)[^.?]+\\.)images-)amazon\|ia\\.media-imdb\|m\\.media-amazon)\\.com/images/[^/]/[^.]+(?:(?!\\.[A-Za-z]{3,4}$)\\.[^A-Z_.]+)*)(?:$\|(?!_(?:CB\|V)\\d{4,}_\\.)[^?]*(\\.\\w+).*)", "s":"return node.closest(\"a:is([href*='/dp/'],[href*='/gp/slredirect/'])\")?0:'https://'+m[1]+m[2]"}`
 AndroidPIT avatars | `{"r":"fs(\\d+)\\.androidpit\\.info/user/(x\\d+)/(\\d+)-65x70(.+)","s":"http://fs$1.androidpit.info/user/$2/$3-130x140$4"}`
 AndroidTapp | `{"r":"http:\\/\\/www.androidtapp.com\\/wp-content\\/uploads\\/(\\d{4}\\/\\d{2}\\/.+)-120x200\\.(png\|jpg)","s":"http://www.androidtapp.com/wp-content/uploads/$1.$2"}`
 AniList.co | `{"d": "anilist.co", "s": "var url = node.style.backgroundImage.slice(5,-2); return [url.replace(/\\/(avatar\|cover)\\/[^\\/]*/i,'/$1/large')]"}`
@@ -204,7 +206,7 @@ Pinterest | `{"d":"pinterest.com","e":"img, .Pin *","s":"if (e=node.localName=='
 PixelMake | `{"r":"pixelmake\\.ru/gallery/photo/full/\\?idPhoto=(.*)","s":"http://pixelmake.ru/uploads/full/$1.jpg"}`
 PixelUp | `{"r":"pixelup\\.net/image","q":"center img"}`
 pixhost.to fix | `{"r":"pixhost.to","q":"#image"}`
-Pixiv | `{"r":"(www\\.pixiv\\.net)/(?:\\w\\w/)?artworks/(\\d+).*", "s":"https://$1/ajax/illust/$2/pages", "g":"let _=JSON.parse(text).body.map(_=>({url:_.urls.original})), i=node.querySelector('img[alt]'); _.title=i?i.alt:node.href; return _", "xhr":true}`
+Pixiv | `{"r":"(www\\.pixiv\\.net)/(?:\\w\\w/)?artworks/(\\d+).*", "s":"https://$1/ajax/illust/$2/pages", "g":"let _=JSON.parse(text).body.map(_=>({url:_.urls.original})),i=node.querySelector('img[alt]');_.title=i?i.alt:node.href;return _", "xhr":true}`
 Pixs | `{"r":"pixs\\.ru/showimage/.*","q":"#imgg"}`
 pixsense.net | `{"r":"(www\\.)?pixsense\\.net\\/site\\/v\\/.+","q":"a[href][style=\"float:left\"]","xhr":true}`
 PIXXXels.org | `{"r":"pixxxels\\.org","q":"a.btn:nth-child(2)"}`
