@@ -206,7 +206,7 @@ Pinterest | `{"d":"pinterest.com","e":"img, .Pin *","s":"if (e=node.localName=='
 PixelMake | `{"r":"pixelmake\\.ru/gallery/photo/full/\\?idPhoto=(.*)","s":"http://pixelmake.ru/uploads/full/$1.jpg"}`
 PixelUp | `{"r":"pixelup\\.net/image","q":"center img"}`
 pixhost.to fix | `{"r":"pixhost.to","q":"#image"}`
-Pixiv | `{"r":"(www\\.pixiv\\.net)/(?:\\w\\w/)?artworks/(\\d+).*", "s":"https://$1/ajax/illust/$2/pages", "g":"let _=JSON.parse(text).body.map(_=>({url:_.urls.original})),i=node.querySelector('img[alt]');_.title=i?i.alt:node.href;return _", "xhr":true}`
+Pixiv | `{"r":"(www\\.pixiv\\.net)/(?:\\w\\w/)?artworks/(\\d+).*", "s":"if(!location.host.endsWith('pixiv.net'))rule.xhr=true;return 'https://'+m[1]+'/ajax/illust/'+m[2]+'/pages'", "g":"let _=JSON.parse(text).body.map(_=>({url:_.urls.original})),i=node.querySelector('img[alt]');_.title=i?i.alt:node.href;return _"}`
 Pixs | `{"r":"pixs\\.ru/showimage/.*","q":"#imgg"}`
 pixsense.net | `{"r":"(www\\.)?pixsense\\.net\\/site\\/v\\/.+","q":"a[href][style=\"float:left\"]","xhr":true}`
 PIXXXels.org | `{"r":"pixxxels\\.org","q":"a.btn:nth-child(2)"}`
