@@ -213,7 +213,6 @@ PIXXXels.org | `{"r":"pixxxels\\.org","q":"a.btn:nth-child(2)"}`
 Popoholic | `{"r":"(popoholic\\.com/)(images2?/.+)","s":"http://$1big$2"}`
 pornpics.com - gallery | `{"d":"pornpics.com","e":"a[href*='/galleries/']","g":{"image":"#main a[href$='jpg']","title":".gallery-title-h1"}}`
 postimg.cc | `{"r":"postimg\\.cc","q":"#download"}`
-postimg.org | `{"r":"postimg\\.org","q":"a.btn:nth-child(2)"}`
 Powerlogo | `{"r":"powerlogo\\.ru/show-image.php","q":".content-container > center > img"}`
 prntscr.com + prnt.sc | `{"r":"//(prntscr\\.com\|prnt\\.sc)\\/(.+)","q":"meta[property='og:image']","xhr":true}`
 PublicFeet | `{"d":"publicfeet.com","e":"a > div.pvbox","s":"return 'http://www.publicfeet.com/photos/' + /[0-9]+/.exec(node.style.backgroundImage) + '.jpg';"}`
