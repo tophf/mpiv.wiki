@@ -267,6 +267,7 @@ up.sexfv.com | `{"r":"(up\\.sexfv\\.com/image\\.php\\?d)m(=\\w+)","s":"http://$1
 Userstyles.org | `{"r":"userstyles\\.org/styles/\\d+/","q":"a[title]"}`
 Userstyles.org (search results) | `{"d":"userstyles.org","r":"(//.+?style_screenshot)(?:_thumbnail\|)(s/.*?)(?:-thumbnail\|)(\\..+)","s":"$1$2$3"}`
 vavvi.com | `{"r":"(vavvi\\.com/images/\\d+/\\d+/\\w+)_tn(\\.\\w+)","s":"http://$1$2"}`
+vecteezy.com | `{"d:": "vecteezy.com", "html": true, "r": "src=\"([^\"]+)/thumbnails/([0-9/]+)small\\w*(/[^\"]+)", "s": "$1/previews/$2non_2x$3"}`
 Vidble (single picture) | `{"r":"vidble.com\\/album\\/([a-zA-Z0-9]+)","q":"#ContentPlaceHolder1_divContent center img"}`
 VK (Avatars) | `{"r":"userapi\\.com\\/u(\\d+)\\/e_","s":"http://vk.com/id$1","html":true,"q":"#page_avatar img"}`
 VK (Photos) | `{"d":"vk.com","r":"vk\\.me/.+?\\.jpg","s":"return (m=node.parentNode.outerHTML.replace(/&quot;/g,'').match(/(http.+?),.+?,z_:\\[(.+?),/)) ? m[1]+m[2]+'.jpg' : (e=document.querySelector('#pv_open_original')) ? e.href : false"}`
