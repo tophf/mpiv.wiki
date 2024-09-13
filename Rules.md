@@ -62,6 +62,7 @@ Direct Upload | `{"r":"directupload\\.net","q":".lupe"}`
 Discogs | `{"r":"(s.pixogs.com\\/image\\/.-)([^\\-]+)-(.+-.+)","s":"http://$1$3"}`
 Dofiga | `{"r":"dofiga\\.net /\\?image=[0-9]","q":"#image"}`
 Douban | `{"r":"(img\\d+\\.douban\\.com/)(?:(view/)(?:photo\|movie_poster_cover)/(?!large)[^/]+\|(icon/u(?=\\d))\|[sm](?=pic/))(.*)","s":"return 'http://' + m[1] + (m[2] ? m[2] + 'photo/photo' : ((m[3]\|\|'') + 'l')) + m[4];"}`
+Dreamstime | `{"d": "dreamstime.com", "e": {"a": "img"}, "s":"/^//"}`
 DumpPix | `{"r":"(www\\.dumppix\\.com/images/\\w+)_thumb\\.jpg","s":"http://$1.jpg","html":true,"xhr":true}`
 e621 | `{"r":"e621\\.net/post/show/","q":"div.content a[href*='/data/']"}`
 EasyIMGHost | `{"r":"easyimghost\\.com\\/ImageHosting\\/","q":"img#img_obj"}`
@@ -242,6 +243,7 @@ SoundCloud | `{"d":"soundcloud.com","e":"a,img,.image__full","html":true,"r":"(/
 Spiegel Online | `{"r":"(cdn[0-9]+\\.spiegel\\.de/images/image-[0-9]+)","s":"http://$1-galleryV9-egni.jpg"}`
 ss.movierls.net | `{"r":"ss\\.movierls\\.net/image/\\w+$","q":"link[rel=\"image_src\"]","xhr":true}`
 StillPics | `{"r":"stillpics\\.net\\/image","q":"#theimage","xhr":true}`
+stock.adobe.com | `{"d": "stock.adobe.com", "e": {".search-result-cell": ".js-search-result-thumbnail"}, "q": "meta[property='og:image']"}
 StockTwits | `{"d":"stocktwits.com","r":"stream_\\d+","s":"/stream/original/"}`
 Subefotos | `{"r":"subefotos.com/ver/\\?([a-z0-9\\.]+)","s":"http://fotos.subefotos.com/$1"}`
 Swagirl | `{"r":"swagirl\\.com/host/view","q":"img.img_full_screen"}`
