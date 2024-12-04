@@ -187,6 +187,7 @@ MyPix | `{"r":"mypix\\.me/viewer.php","q":".page_body > div > div > a > img"}`
 MyWed | `{"r":"mywed\\.ru(.+)?\\/photo\\/","q":".pict"}`
 nhentai | `{"d":"nhentai.net","r":"nhentai\\.net\\/g\\/[0-9]*\\/[0-9]*\\/","q":"#image-container>a>img"}`
 nhentai - cover link (gallery mode) | `{"d": "nhentai.", "e": "a.cover", "g": { "entry": ".gallerythumb", "fix": "return isURL ? s.replace(/(\\d+)t\\./,'$1.').replace('//t','//i') : s" }}`
+old.reddit gallery in posts (hover the title) | `{"d":"reddit.com", "u": "\|\|reddit.com/gallery/", "g": {"image": "figure a", "fix": "var m; return isURL && (m=s.match(/(redd\\.it\\/\\w+\\.\\w+)/)) ? 'https://i.'+m[1] : s"}}`
 Paheal | `{"d":"rule34.paheal.net","r":"^(.+?/)_thumbs.*","s":"return node.parentNode.href","q":"#main_image"}`
 Photobucket | `{"r":"(i\\d+\\.photobucket\\.com/.+/)th_([^/]+\\.(?:png\|jpg\|jpeg))$","s":"http://$1$2"}`
 Photosight | `{"r":"photosight\\.ru/photos","q":".bigphotobox"}`
