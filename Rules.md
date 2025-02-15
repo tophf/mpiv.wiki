@@ -295,6 +295,6 @@ yapx.ru | `{"r":"^(\\w+://)(?:i\\.)?(yapx\\.ru/\\w+?)s?(\\.(?!gif)\\w+)$","s":"$
 You-Logo | `{"r":"you-logo\\.ru/thumbnails/","s":"/thumbnails/pictures/"}`
 Youpic | `{"r":"youpic\\.su\\/view.php","q":"#img_view"}`
 YouTube (disable over thumbnails) | `{"d":"www.youtube.com","e":"ytd-thumbnail *","s":""}`
-YouTube (preview image) | `{"r":"(youtu\\.be/\|youtube\\.(googleapis\\.)?com/(watch.+?v=\|v/))([a-z0-9_-]+)","s":"https://img.youtube.com/vi/$4/0.jpg"}`
+YouTube (preview image) | `{"u": "||youtu","r":"(youtu\\.be/\|youtube\\.(googleapis\\.)?com/(watch.+?v=\|v/))([a-z0-9_-]+)","s":["https://img.youtube.com/vi/$4/maxresdefault.jpg","https://img.youtube.com/vi/$4/0.jpg"]}`
 YYets | `{"r":"(res\\.yyets\\.com\\/ftp\\/\\d+\\/\\d+)\\/[ms]_(.*)","s":"http://$1/$2"}`
 Zimbio | `{"r":"(www.+zimbio\\.com\\/.+)[a-z](\\.jpg)","s":"http://$1x$2","html":true}`
