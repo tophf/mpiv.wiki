@@ -16,6 +16,11 @@ Basics
     </tr>
     </thead>
     <tbody>
+    <tr class="odd">
+    <td>"u"</td>
+    <td>AdBlock filter (fast)</td>
+    <td><code>{"u":"|https://example.com/", "q":"#imageid"}</code></td>
+    </tr>
     <tr class="even">
     <td>"r"</td>
     <td>regular expression</td>
