@@ -17,32 +17,31 @@ in GreasyFork's forum can be installed by clicking them.
 
 Read on if you're familiar with
 [HTML](http://en.wikipedia.org/wiki/HTML), [CSS
-selectors](http://www.w3schools.com/cssref/css_selectors.asp) and
+selectors](http://www.w3schools.com/cssref/css_selectors.asp), [AdBlock filters](https://adguard.com/kb/general/ad-filtering/create-own-filters), and
 [regular
 expressions](http://msdn.microsoft.com/en-us/library/az24scfc.aspx).
 
-In the simplest case, a host rule consists of a URL pattern and a CSS
+In the simplest case, a host rule consists of an URL pattern and a CSS
 selector:
 
--   The URL pattern is a regular expression which is used to identify
+-   The URL pattern is an AdBlock Filter which is used to identify
     links that point to a page where an image is expected. For example,
     links to pages on ImageBam begin with
     `http://www.imagebam.com/image/`. A possible expression for this
-    would be `imagebam\.com/image/` - protocol and subdomain are rarely
-    needed and leaving them out makes things easier to read.
+    would be `||imagebam.com/image/`.
 -   The CSS selector is used to find the element that holds the image on
     the page behind the link. If found, MPIV will look for `src`, `href`
     and `content` attributes. If none of them exists, MPIV will scan the
     element's HTML source and pick the first absolute URL.
 
 Host rules are written in [JSON
-format](http://en.wikipedia.org/wiki/JSON). The regular expression goes
-in property `"r"`, the CSS selector goes in property `"q"` (query).
+format](http://en.wikipedia.org/wiki/JSON). The URL pattern goes
+in property `"u"`, the CSS selector goes in property `"q"` (query).
 Don't forget to [escape special
 characters](http://en.wikipedia.org/wiki/Escape_character), e.g. `\`
 becomes `\\` and `"` becomes `\"` when written as JSON string.
 
-&nbsp;&nbsp;&nbsp;&nbsp;Example: `{"r":"imagebam\\.com/image/", "q":"img[id]"}`
+&nbsp;&nbsp;&nbsp;&nbsp;Example: `{"u":"||imagebam.com/image/", "q":"img[id]"}`
 
 You can show text as caption using property `"c"` which works similarly
 to property `"q"`, i.e. you specify a CSS selector and MPIV will pick
@@ -53,7 +52,7 @@ If `"q"` doesn't exist, the selector will be applied on the local
 (currently active) browser tab.
 
 &nbsp;&nbsp;&nbsp;&nbsp;Example:
-`{"r":"pinterest\\.com/pin/", "q":".pinImage", "c":"meta[property='og:description']"}`
+`{"u":"||pinterest.com/pin/", "q":".pinImage", "c":"meta[property='og:description']"}`
 
 MPIV shows HTML tooltips as caption by defaut. This means if property
 `"c"` is not used, MPIV will display the text from the [title
