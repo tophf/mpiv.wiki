@@ -74,7 +74,6 @@ Encyclopedia Damatica | `{"r":"(images\\.encyclopediadramatica\\.es/)thumb/([a-z
 ExtraImage | `{"r":"extraimage\\.net","q":"#image-viewer-container"}`
 ExtraImago | `{"r":"extraimago\\.com/image/","q":"a.btn:nth-child(1)"}`
 fansshare | `{"r":"www\\.fansshare\\.com","q":"#mainimage"}`
-fastpic.ru | `{"e": "a[href*=fastpic][href*=view]", "q": ".image"}`
 Feedly | `{"d":"feedly.com","e":".visual, #floatingBar img, #feedlyPageHeader img","s":"return node.classList.contains('visual') && (m=node.style.backgroundImage.match(/(http.+?)\"?\\)/)) ? m[1] : ''"}`
 Fitbamob | `{"r":"fitbamob.com/(b\|r/[a-z]+)/([0-9a-z]+)","s":"http://fitbamob.com/api/1.1/video/$2/?mode=embed&format=json","q":"return JSON.parse(text).webm_url"}`
 forum.scanlover.com (attachments) | `{"r":"forum\\.scanlover\\.com/attachmentshow\\.php\\?attachmentid=\\d+&d=\\d+","q":"img#photo"}`
